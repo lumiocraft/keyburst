@@ -1,0 +1,40 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Test
+        run: go test ./...
+      - name: Selftest
+        run: |
+          go build -o selftest.exe .
+          .\selftest.exe -selftest
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build
+        shell: pwsh
+        run: |
+          $v = "${{ github.event.release.tag_name }}"
+          $env:CGO_ENABLED = "0"
+          foreach ($arch in "amd64", "arm64") {
+            $env:GOOS = "windows"; $env:GOARCH = $arch
+            go build -trimpath -ldflags "-s -w -H windowsgui -X main.Version=$v" -o "lumio-keyburst.exe" .
+            Compress-Archive -Path lumio-keyburst.exe, README.md, LICENSE -DestinationPath "lumio-keyburst-$v-windows-$arch.zip" -Force
+            Remove-Item lumio-keyburst.exe
+          }
+      - name: Upload to the release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" lumio-keyburst-*.zip --clobber
