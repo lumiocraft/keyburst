@@ -4,11 +4,11 @@
 
 **Every key you press lets off a tiny burst of hearts, stars and sparkles.**
 
-A little desktop toy by [Lumio](https://github.com/botyoiu852). About 2.5 MB, no install, light on memory, and it never gets in the way of your clicks.
+A little desktop toy by [Lumio](https://github.com/lumiocraft). About 2.5 MB, no install, light on memory, and it never gets in the way of your clicks.
 
 ![Lumio Keyburst in action](docs/demo.svg)
 
-[![CI](https://github.com/botyoiu852/lumio-keyburst/actions/workflows/ci.yml/badge.svg)](https://github.com/botyoiu852/lumio-keyburst/actions/workflows/ci.yml)
+[![CI](https://github.com/lumiocraft/lumio-keyburst/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-keyburst/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff8fc0.svg)](LICENSE)
 ![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%2F11-b79cff.svg)
 
@@ -26,7 +26,7 @@ Typing is better when the screen cheers you on. Lumio Keyburst draws soft, glowi
 
 ## Install
 
-1. Download the latest zip for your PC from the [Releases page](https://github.com/botyoiu852/lumio-keyburst/releases/latest) (`windows-amd64` for most PCs, `windows-arm64` for Windows on ARM).
+1. Download the latest zip for your PC from the [Releases page](https://github.com/lumiocraft/lumio-keyburst/releases/latest) (`windows-amd64` for most PCs, `windows-arm64` for Windows on ARM).
 2. Unzip it anywhere and double-click `lumio-keyburst.exe`.
 3. Start typing. A small heart appears in your system tray.
 
@@ -65,7 +65,7 @@ Some apps (many browsers and Electron apps) don't tell Windows where their text 
 You need [Go](https://go.dev/dl/) 1.21 or newer. No other dependencies.
 
 ```bash
-git clone https://github.com/botyoiu852/lumio-keyburst.git
+git clone https://github.com/lumiocraft/lumio-keyburst.git
 cd lumio-keyburst
 go test ./...
 # on Windows:
