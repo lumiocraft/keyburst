@@ -60,6 +60,10 @@ lumio-keyburst.exe [-mode mixed|hearts|stars|sparkles] [-size 1.0] [-at auto|car
 
 Some apps (many browsers and Electron apps) don't tell Windows where their text cursor is. In those, `auto` puts the burst at your mouse pointer.
 
+## Uninstall
+
+Keyburst is a portable app and saves no settings file. Quit it from its tray menu (or press **Ctrl + Shift + Alt + Q**), then delete the folder you unzipped. Keyburst never adds itself to startup. Only if you added a startup shortcut yourself: press `Win + R`, type `shell:startup`, and delete the shortcut you made there.
+
 ## Build from source
 
 You need [Go](https://go.dev/dl/) 1.21 or newer. No other dependencies.
