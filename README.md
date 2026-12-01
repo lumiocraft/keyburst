@@ -10,7 +10,7 @@ A little desktop toy by [Lumio](https://github.com/lumiocraft). About 2.5 MB, no
 
 [![CI](https://github.com/lumiocraft/lumio-keyburst/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-keyburst/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff8fc0.svg)](LICENSE)
-![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%2F11-b79cff.svg)
+![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%2F11-555555.svg)
 
 </div>
 
