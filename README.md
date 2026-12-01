@@ -16,7 +16,7 @@ A little desktop toy by [Lumio](https://github.com/lumiocraft). About 2.5 MB, no
 
 ## Why
 
-Typing is better when the screen cheers you on. Lumio Keyburst draws soft, glowing, pastel particles next to your text cursor while you type. Hit **Space** or **Enter** for a bigger burst. That's the whole app.
+Typing is better when the screen cheers you on. Lumio Keyburst draws small, colorful pastel particles next to your text cursor while you type. Hit **Space** or **Enter** for a bigger burst. That's the whole app.
 
 - **Tiny.** One file of about 2.5 MB. No runtime, no installer, no dependencies.
 - **Light.** It draws only the small patch of screen where particles are, and goes fully idle (window hidden) when you stop typing.
@@ -86,7 +86,7 @@ The README animation is a plain SVG. For a pixel-exact capture of the real rende
 
 - Keys are detected by polling `GetAsyncKeyState` dozens of times a second. It only reports up/down, so there is no keyboard hook and nothing to log.
 - The overlay is a layered, topmost, click-through window (`WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE`). Each frame is drawn in software into a premultiplied-alpha bitmap and handed to `UpdateLayeredWindow`.
-- Shapes are signed distance fields sampled from tiny pre-computed tables, which gives smooth edges and a soft glow at a very low cost.
+- Shapes are signed distance fields sampled from tiny pre-computed tables, which gives smooth edges at a very low cost.
 - The window is resized every frame to the box around the live particles, so idle cost is close to zero.
 
 ## Roadmap

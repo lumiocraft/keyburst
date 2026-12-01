@@ -48,10 +48,10 @@ const (
 
 var palette = [][3]float32{
 	{1.00, 0.55, 0.75}, // pink
-	{0.75, 0.62, 1.00}, // lavender
-	{0.55, 0.95, 0.85}, // mint
+	{1.00, 0.78, 0.45}, // amber
+	{0.62, 0.88, 0.45}, // leaf
 	{1.00, 0.90, 0.50}, // butter
-	{0.55, 0.80, 1.00}, // sky
+	{1.00, 0.55, 0.45}, // coral
 	{1.00, 0.70, 0.55}, // peach
 }
 
@@ -195,7 +195,7 @@ func (s *System) Bounds() (x0, y0, x1, y1 int, ok bool) {
 	maxX, maxY := float32(-math.MaxFloat32), float32(-math.MaxFloat32)
 	for i := range s.P {
 		p := &s.P[i]
-		h := p.Size*1.6*1.45 + 3 // pop-in overshoot + glow margin
+		h := p.Size * 1.6 * 1.45 // pop-in overshoot
 		minX = min32(minX, p.X-h)
 		minY = min32(minY, p.Y-h)
 		maxX = max32(maxX, p.X+h)
@@ -364,15 +364,7 @@ func (s *System) Render(buf []byte, stride, w, h, ox, oy int) {
 				} else if core > 1 {
 					core = 1
 				}
-				glow := float32(0)
-				if d > 0 {
-					g := 1 - d/0.75
-					glow = g * g * 0.30
-				} else {
-					glow = 0.30
-				}
-				a := core + glow*(1-core)
-				a *= alpha
+				a := core * alpha
 				if a <= 0.003 {
 					continue
 				}

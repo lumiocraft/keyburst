@@ -7,7 +7,7 @@
 <circle id="d" r="9"/>
 </defs>
 <style>
-.t{font:600 28px 'DejaVu Sans Mono',Consolas,Menlo,monospace;fill:#ebe8ff;opacity:0}
+.t{font:600 28px 'DejaVu Sans Mono',Consolas,Menlo,monospace;fill:#f4efe3;opacity:0}
 .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 use{transform-origin:0 0}
@@ -89,11 +89,11 @@ use{transform-origin:0 0}
 @keyframes p58{0.0%{opacity:0;transform:translate(337px,134px) scale(0)}52.32%{opacity:0;transform:translate(337px,134px) scale(0)}52.33%{opacity:1.00;transform:translate(337px,134px) rotate(42deg) scale(0.00)}55.82%{opacity:1.00;transform:translate(312px,114px) rotate(42deg) scale(0.94)}59.31%{opacity:1.00;transform:translate(286px,103px) rotate(43deg) scale(0.94)}62.8%{opacity:1.00;transform:translate(261px,101px) rotate(43deg) scale(0.94)}66.29%{opacity:1.00;transform:translate(236px,108px) rotate(44deg) scale(0.94)}69.77%{opacity:0.70;transform:translate(210px,124px) rotate(45deg) scale(0.94)}73.26%{opacity:0.00;transform:translate(185px,149px) rotate(45deg) scale(0.94)}73.28%{opacity:0;transform:translate(0px,0px) scale(0)}100.0%{opacity:0;transform:translate(0px,0px) scale(0)}}
 @keyframes p59{0.0%{opacity:0;transform:translate(337px,134px) scale(0)}52.32%{opacity:0;transform:translate(337px,134px) scale(0)}52.33%{opacity:1.00;transform:translate(337px,134px) rotate(9deg) scale(0.00)}55.67%{opacity:1.00;transform:translate(373px,130px) rotate(35deg) scale(0.74)}59.01%{opacity:1.00;transform:translate(409px,134px) rotate(61deg) scale(0.74)}62.35%{opacity:1.00;transform:translate(445px,146px) rotate(87deg) scale(0.74)}65.68%{opacity:1.00;transform:translate(481px,167px) rotate(114deg) scale(0.74)}69.02%{opacity:0.67;transform:translate(517px,195px) rotate(140deg) scale(0.74)}72.36%{opacity:0.00;transform:translate(553px,232px) rotate(166deg) scale(0.74)}72.37%{opacity:0;transform:translate(0px,0px) scale(0)}100.0%{opacity:0;transform:translate(0px,0px) scale(0)}}
 </style>
-<rect width="720" height="300" fill="#181626"/>
-<rect x="18" y="18" width="684" height="264" rx="12" fill="#221f36" stroke="#46406e"/>
-<path d="M18 30 a12 12 0 0 1 12 -12 H690 a12 12 0 0 1 12 12 V50 H18Z" fill="#2e2a48"/>
-<circle cx="40" cy="34" r="6" fill="#ff5f6d"/><circle cx="62" cy="34" r="6" fill="#ffc857"/><circle cx="84" cy="34" r="6" fill="#6ee7b7"/>
-<text x="360.0" y="39" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#beb9e6">notes.txt - Lumio Keyburst</text>
+<rect width="720" height="300" fill="#1c1b19"/>
+<rect x="18" y="18" width="684" height="264" rx="12" fill="#2a2724" stroke="#5c5344"/>
+<path d="M18 30 a12 12 0 0 1 12 -12 H690 a12 12 0 0 1 12 12 V50 H18Z" fill="#3b362f"/>
+<circle cx="40" cy="34" r="6" fill="#ff5f6d"/><circle cx="62" cy="34" r="6" fill="#ffc857"/><circle cx="84" cy="34" r="6" fill="#a3d977"/>
+<text x="360.0" y="39" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#d9cfbb">notes.txt - Lumio Keyburst</text>
 <text x="60.0" y="150" class="t" style="animation:c0 6.0s linear infinite">H</text>
 <text x="76.8" y="150" class="t" style="animation:c1 6.0s linear infinite">e</text>
 <text x="93.6" y="150" class="t" style="animation:c2 6.0s linear infinite">l</text>
@@ -111,64 +111,64 @@ use{transform-origin:0 0}
 <text x="295.2" y="150" class="t" style="animation:c14 6.0s linear infinite">i</text>
 <text x="312.0" y="150" class="t" style="animation:c15 6.0s linear infinite">o</text>
 <text x="328.8" y="150" class="t" style="animation:c16 6.0s linear infinite">!</text>
-<use href="#s" fill="#8cccff" style="animation:p0 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p0 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ffb38c" style="animation:p1 6.0s linear infinite" opacity="0"/>
 <use href="#d" fill="#ff8cc0" style="animation:p2 6.0s linear infinite" opacity="0"/>
 <use href="#p" fill="#ff8cc0" style="animation:p3 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cccff" style="animation:p4 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ff8c73" style="animation:p4 6.0s linear infinite" opacity="0"/>
 <use href="#p" fill="#ff8cc0" style="animation:p5 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ff8cc0" style="animation:p6 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p7 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ff8cc0" style="animation:p8 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ff8cc0" style="animation:p9 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p10 6.0s linear infinite" opacity="0"/>
-<use href="#p" fill="#8cf2d9" style="animation:p11 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#bf9eff" style="animation:p12 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#bf9eff" style="animation:p13 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cccff" style="animation:p14 6.0s linear infinite" opacity="0"/>
-<use href="#d" fill="#bf9eff" style="animation:p15 6.0s linear infinite" opacity="0"/>
+<use href="#p" fill="#9ee073" style="animation:p11 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ffc773" style="animation:p12 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ffc773" style="animation:p13 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p14 6.0s linear infinite" opacity="0"/>
+<use href="#d" fill="#ffc773" style="animation:p15 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p16 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cccff" style="animation:p17 6.0s linear infinite" opacity="0"/>
-<use href="#d" fill="#8cccff" style="animation:p18 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#bf9eff" style="animation:p19 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cf2d9" style="animation:p20 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p17 6.0s linear infinite" opacity="0"/>
+<use href="#d" fill="#ff8c73" style="animation:p18 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ffc773" style="animation:p19 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#9ee073" style="animation:p20 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ffb38c" style="animation:p21 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ff8cc0" style="animation:p22 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cf2d9" style="animation:p23 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cccff" style="animation:p24 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cf2d9" style="animation:p25 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#9ee073" style="animation:p23 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p24 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#9ee073" style="animation:p25 6.0s linear infinite" opacity="0"/>
 <use href="#p" fill="#ff8cc0" style="animation:p26 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p27 6.0s linear infinite" opacity="0"/>
-<use href="#p" fill="#bf9eff" style="animation:p28 6.0s linear infinite" opacity="0"/>
+<use href="#p" fill="#ffc773" style="animation:p28 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ffb38c" style="animation:p29 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cccff" style="animation:p30 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cf2d9" style="animation:p31 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ff8c73" style="animation:p30 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#9ee073" style="animation:p31 6.0s linear infinite" opacity="0"/>
 <use href="#p" fill="#ffe680" style="animation:p32 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cccff" style="animation:p33 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p33 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p34 6.0s linear infinite" opacity="0"/>
 <use href="#d" fill="#ff8cc0" style="animation:p35 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p36 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cccff" style="animation:p37 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p37 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ff8cc0" style="animation:p38 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p39 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ff8cc0" style="animation:p40 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cf2d9" style="animation:p41 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#9ee073" style="animation:p41 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ff8cc0" style="animation:p42 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p43 6.0s linear infinite" opacity="0"/>
 <use href="#p" fill="#ffb38c" style="animation:p44 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ffe680" style="animation:p45 6.0s linear infinite" opacity="0"/>
-<use href="#p" fill="#8cf2d9" style="animation:p46 6.0s linear infinite" opacity="0"/>
-<use href="#p" fill="#8cccff" style="animation:p47 6.0s linear infinite" opacity="0"/>
+<use href="#p" fill="#9ee073" style="animation:p46 6.0s linear infinite" opacity="0"/>
+<use href="#p" fill="#ff8c73" style="animation:p47 6.0s linear infinite" opacity="0"/>
 <use href="#p" fill="#ff8cc0" style="animation:p48 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cccff" style="animation:p49 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ff8c73" style="animation:p49 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ffe680" style="animation:p50 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cf2d9" style="animation:p51 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#9ee073" style="animation:p51 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ffb38c" style="animation:p52 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ffb38c" style="animation:p53 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#8cccff" style="animation:p54 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#bf9eff" style="animation:p55 6.0s linear infinite" opacity="0"/>
-<use href="#h" fill="#bf9eff" style="animation:p56 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ff8c73" style="animation:p54 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ffc773" style="animation:p55 6.0s linear infinite" opacity="0"/>
+<use href="#h" fill="#ffc773" style="animation:p56 6.0s linear infinite" opacity="0"/>
 <use href="#s" fill="#ff8cc0" style="animation:p57 6.0s linear infinite" opacity="0"/>
 <use href="#h" fill="#ff8cc0" style="animation:p58 6.0s linear infinite" opacity="0"/>
-<use href="#s" fill="#8cccff" style="animation:p59 6.0s linear infinite" opacity="0"/>
+<use href="#s" fill="#ff8c73" style="animation:p59 6.0s linear infinite" opacity="0"/>
 </svg>
