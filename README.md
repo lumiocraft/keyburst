@@ -31,12 +31,14 @@ Typing is better when the screen cheers you on. keyburst draws small, colorful p
 ## Install
 
 1. Download the latest zip for your PC from the [Releases page](https://github.com/lumiocraft/keyburst/releases/latest) (`windows-amd64` for most PCs, `windows-arm64` for Windows on ARM).
-2. Unzip it anywhere and double-click `lumio-keyburst.exe`.
+2. Unzip it anywhere and double-click `keyburst.exe`.
+
+   Older downloads shipped as `lumio-keyburst.exe`. It is the same program under its old name; new releases use `keyburst.exe`.
 3. Start typing. A small heart appears in your system tray.
 
 Windows SmartScreen may say the app is unrecognized, because the file is new and not code-signed. Click **More info**, then **Run anyway**. If you'd rather not trust a binary, [build it yourself](#build-from-source), it takes one command.
 
-To start it with Windows, press `Win + R`, type `shell:startup`, and drop a shortcut to `lumio-keyburst.exe` in that folder.
+To start it with Windows, press `Win + R`, type `shell:startup`, and drop a shortcut to `keyburst.exe` in that folder.
 
 ## Use
 
@@ -53,7 +55,7 @@ Can't find the tray icon? Press **Ctrl + Shift + Alt + Q** to quit.
 Command line options (run from a terminal, or put them in a shortcut's target):
 
 ```text
-lumio-keyburst.exe [-mode mixed|hearts|stars|sparkles] [-size 1.0] [-at auto|caret|mouse]
+keyburst.exe [-mode mixed|hearts|stars|sparkles] [-size 1.0] [-at auto|caret|mouse]
 
   -mode   which shapes appear (default mixed)
   -size   particle size multiplier, 0.5 to 3 (default 1.0)
@@ -77,14 +79,14 @@ git clone https://github.com/lumiocraft/keyburst.git
 cd keyburst
 go test ./...
 # on Windows:
-go build -ldflags "-s -w -H windowsgui" -o lumio-keyburst.exe .
+go build -ldflags "-s -w -H windowsgui" -o keyburst.exe .
 # from Linux or macOS, cross-compile:
-GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H windowsgui" -o lumio-keyburst.exe .
+GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H windowsgui" -o keyburst.exe .
 ```
 
-The particle engine (`particles.go`) is plain Go and its tests run on any OS. The Windows window, tray and keyboard code lives in `overlay_windows.go`. GitHub Actions builds the app on a real Windows machine and runs `lumio-keyburst -selftest` (opens the overlay, draws 40 frames, exits) on every push.
+The particle engine (`particles.go`) is plain Go and its tests run on any OS. The Windows window, tray and keyboard code lives in `overlay_windows.go`. GitHub Actions builds the app on a real Windows machine and runs `keyburst -selftest` (opens the overlay, draws 40 frames, exits) on every push.
 
-The README animation is a plain SVG. For a pixel-exact capture of the real renderer, `lumio-keyburst -frames out -script script.json` renders a scripted keystroke sequence to transparent PNG frames.
+The README animation is a plain SVG. For a pixel-exact capture of the real renderer, `keyburst -frames out -script script.json` renders a scripted keystroke sequence to transparent PNG frames.
 
 ## How it works
 
