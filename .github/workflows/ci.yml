@@ -26,8 +26,8 @@ jobs:
           go-version: "1.22"
       - run: go vet ./...
       - name: Build
-        run: go build -o lumio-keyburst-test.exe .
+        run: go build -o keyburst-test.exe .
       - name: Selftest (opens the overlay, draws frames, exits)
         run: |
-          .\lumio-keyburst-test.exe -selftest
+          .\keyburst-test.exe -selftest
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

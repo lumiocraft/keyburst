@@ -1,4 +1,4 @@
-// Lumio Keyburst: every key you press lets off a little burst of hearts,
+// Keyburst: every key you press lets off a little burst of hearts,
 // stars and sparkles on your screen. Tiny, click-through, Windows 10/11.
 package main
 
@@ -32,7 +32,7 @@ func main() {
 	flag.Parse()
 
 	if *version {
-		fmt.Println("Lumio Keyburst", Version)
+		fmt.Println("Keyburst", Version)
 		return
 	}
 	mode, ok := ParseMode(*modeS)

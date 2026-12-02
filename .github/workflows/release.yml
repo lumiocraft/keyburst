@@ -29,12 +29,12 @@ jobs:
           $env:CGO_ENABLED = "0"
           foreach ($arch in "amd64", "arm64") {
             $env:GOOS = "windows"; $env:GOARCH = $arch
-            go build -trimpath -ldflags "-s -w -H windowsgui -X main.Version=$v" -o "lumio-keyburst.exe" .
-            Compress-Archive -Path lumio-keyburst.exe, README.md, LICENSE -DestinationPath "lumio-keyburst-$v-windows-$arch.zip" -Force
-            Remove-Item lumio-keyburst.exe
+            go build -trimpath -ldflags "-s -w -H windowsgui -X main.Version=$v" -o "keyburst.exe" .
+            Compress-Archive -Path keyburst.exe, README.md, LICENSE -DestinationPath "keyburst-$v-windows-$arch.zip" -Force
+            Remove-Item keyburst.exe
           }
       - name: Upload to the release
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ github.event.release.tag_name }}" lumio-keyburst-*.zip --clobber
+        run: gh release upload "${{ github.event.release.tag_name }}" keyburst-*.zip --clobber

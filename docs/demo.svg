@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300">
-<title>Lumio Keyburst: every keypress lets off hearts, stars and sparkles</title>
+<title>Keyburst: every keypress lets off hearts, stars and sparkles</title>
 <defs>
 <path id="h" d="M0 11 C-3 8 -13 2 -13 -6 C-13 -11 -9 -14 -5.5 -14 C-3 -14 -1 -12.8 0 -11 C1 -12.8 3 -14 5.5 -14 C9 -14 13 -11 13 -6 C13 2 3 8 0 11Z"/>
 <path id="s" d="M0 -14 L4 -5 L14 -4 L6.5 3 L8.5 13 L0 8 L-8.5 13 L-6.5 3 L-14 -4 L-4 -5Z"/>
@@ -93,7 +93,7 @@ use{transform-origin:0 0}
 <rect x="18" y="18" width="684" height="264" rx="12" fill="#2a2724" stroke="#5c5344"/>
 <path d="M18 30 a12 12 0 0 1 12 -12 H690 a12 12 0 0 1 12 12 V50 H18Z" fill="#3b362f"/>
 <circle cx="40" cy="34" r="6" fill="#ff5f6d"/><circle cx="62" cy="34" r="6" fill="#ffc857"/><circle cx="84" cy="34" r="6" fill="#a3d977"/>
-<text x="360.0" y="39" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#d9cfbb">notes.txt - Lumio Keyburst</text>
+<text x="360.0" y="39" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#d9cfbb">notes.txt - Keyburst</text>
 <text x="60.0" y="150" class="t" style="animation:c0 6.0s linear infinite">H</text>
 <text x="76.8" y="150" class="t" style="animation:c1 6.0s linear infinite">e</text>
 <text x="93.6" y="150" class="t" style="animation:c2 6.0s linear infinite">l</text>

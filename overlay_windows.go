@@ -261,13 +261,13 @@ func (a *app) init() bool {
 
 	a.overlay, _, _ = pCreateWindowExW.Call(
 		wsExLayered|wsExTransparent|wsExTopmost|wsExToolWindow|wsExNoActivate,
-		uintptr(unsafe.Pointer(ovCls)), uintptr(unsafe.Pointer(utf16("Lumio Keyburst"))),
+		uintptr(unsafe.Pointer(ovCls)), uintptr(unsafe.Pointer(utf16("Keyburst"))),
 		wsPopup, uintptr(a.vx), uintptr(a.vy), 1, 1, 0, 0, hInst, 0)
 	if a.overlay == 0 {
 		return false
 	}
 	a.ctl, _, _ = pCreateWindowExW.Call(0,
-		uintptr(unsafe.Pointer(ctlCls)), uintptr(unsafe.Pointer(utf16("Lumio Keyburst Control"))),
+		uintptr(unsafe.Pointer(ctlCls)), uintptr(unsafe.Pointer(utf16("Keyburst Control"))),
 		0, 0, 0, 0, 0, hwndMessage, 0, hInst, 0)
 
 	screenDC, _, _ := pGetDC.Call(0)
@@ -361,7 +361,7 @@ func (a *app) addTray() {
 	}
 	nid := notifyIconData{Hwnd: a.ctl, ID: 1, Flags: nifMsg | nifIcon | nifTip, CallbackMessage: wmTray, Icon: a.icon}
 	nid.Size = uint32(unsafe.Sizeof(nid))
-	tip, _ := syscall.UTF16FromString("Lumio Keyburst")
+	tip, _ := syscall.UTF16FromString("Keyburst")
 	copy(nid.Tip[:], tip)
 	r, _, _ := pShellNotifyIconW.Call(nimAdd, uintptr(unsafe.Pointer(&nid)))
 	a.trayOK = r != 0

@@ -1,3 +1,3 @@
-module github.com/lumiocraft/lumio-keyburst
+module github.com/lumiocraft/keyburst
 
 go 1.21
