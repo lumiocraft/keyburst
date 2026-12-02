@@ -1,12 +1,16 @@
 <div align="center">
 
-# Keyburst
+# keyburst
 
 **Every key you press lets off a tiny burst of hearts, stars and sparkles.**
 
-A little desktop toy by [Lumio](https://github.com/lumiocraft). About 2.5 MB, no install, light on memory, and it never gets in the way of your clicks.
+A little desktop toy by [lumiocraft](https://github.com/lumiocraft). About 2.5 MB, no install, light on memory, and it never gets in the way of your clicks.
 
-![Keyburst in action](docs/demo.svg)
+![keyburst: before typing, nothing is drawn](docs/1-idle.png)
+![keyburst: a small burst per key press](docs/2-typing.png)
+![keyburst: a bigger burst on Space or Enter](docs/3-burst.png)
+
+*Particles are drawn by the app's own renderer (`-frames` mode) and placed over a mock editor window, because a live Windows capture is not possible from the build machine.*
 
 [![CI](https://github.com/lumiocraft/keyburst/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/keyburst/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff8fc0.svg)](LICENSE)
@@ -16,7 +20,7 @@ A little desktop toy by [Lumio](https://github.com/lumiocraft). About 2.5 MB, no
 
 ## Why
 
-Typing is better when the screen cheers you on. Keyburst draws small, colorful pastel particles next to your text cursor while you type. Hit **Space** or **Enter** for a bigger burst. That's the whole app.
+Typing is better when the screen cheers you on. keyburst draws small, colorful pastel particles next to your text cursor while you type. Hit **Space** or **Enter** for a bigger burst. That's the whole app.
 
 - **Tiny.** One file of about 2.5 MB. No runtime, no installer, no dependencies.
 - **Light.** It draws only the small patch of screen where particles are, and goes fully idle (window hidden) when you stop typing.
@@ -27,12 +31,12 @@ Typing is better when the screen cheers you on. Keyburst draws small, colorful p
 ## Install
 
 1. Download the latest zip for your PC from the [Releases page](https://github.com/lumiocraft/keyburst/releases/latest) (`windows-amd64` for most PCs, `windows-arm64` for Windows on ARM).
-2. Unzip it anywhere and double-click `keyburst.exe`.
+2. Unzip it anywhere and double-click `lumio-keyburst.exe`.
 3. Start typing. A small heart appears in your system tray.
 
 Windows SmartScreen may say the app is unrecognized, because the file is new and not code-signed. Click **More info**, then **Run anyway**. If you'd rather not trust a binary, [build it yourself](#build-from-source), it takes one command.
 
-To start it with Windows, press `Win + R`, type `shell:startup`, and drop a shortcut to `keyburst.exe` in that folder.
+To start it with Windows, press `Win + R`, type `shell:startup`, and drop a shortcut to `lumio-keyburst.exe` in that folder.
 
 ## Use
 
@@ -49,7 +53,7 @@ Can't find the tray icon? Press **Ctrl + Shift + Alt + Q** to quit.
 Command line options (run from a terminal, or put them in a shortcut's target):
 
 ```text
-keyburst.exe [-mode mixed|hearts|stars|sparkles] [-size 1.0] [-at auto|caret|mouse]
+lumio-keyburst.exe [-mode mixed|hearts|stars|sparkles] [-size 1.0] [-at auto|caret|mouse]
 
   -mode   which shapes appear (default mixed)
   -size   particle size multiplier, 0.5 to 3 (default 1.0)
@@ -73,14 +77,14 @@ git clone https://github.com/lumiocraft/keyburst.git
 cd keyburst
 go test ./...
 # on Windows:
-go build -ldflags "-s -w -H windowsgui" -o keyburst.exe .
+go build -ldflags "-s -w -H windowsgui" -o lumio-keyburst.exe .
 # from Linux or macOS, cross-compile:
-GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H windowsgui" -o keyburst.exe .
+GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H windowsgui" -o lumio-keyburst.exe .
 ```
 
-The particle engine (`particles.go`) is plain Go and its tests run on any OS. The Windows window, tray and keyboard code lives in `overlay_windows.go`. GitHub Actions builds the app on a real Windows machine and runs `keyburst -selftest` (opens the overlay, draws 40 frames, exits) on every push.
+The particle engine (`particles.go`) is plain Go and its tests run on any OS. The Windows window, tray and keyboard code lives in `overlay_windows.go`. GitHub Actions builds the app on a real Windows machine and runs `lumio-keyburst -selftest` (opens the overlay, draws 40 frames, exits) on every push.
 
-The README animation is a plain SVG. For a pixel-exact capture of the real renderer, `keyburst -frames out -script script.json` renders a scripted keystroke sequence to transparent PNG frames.
+The README animation is a plain SVG. For a pixel-exact capture of the real renderer, `lumio-keyburst -frames out -script script.json` renders a scripted keystroke sequence to transparent PNG frames.
 
 ## How it works
 
@@ -99,6 +103,4 @@ Ideas and pull requests are welcome. Open an issue first for anything big.
 
 ## License
 
-[MIT](LICENSE). Made with care by Lumio.
-
-More from Lumio: [Digital shop](https://payhip.com/lumiodigitalshop) | [Designs](https://www.redbubble.com/people/LumioDesignsCo/shop) | [Ko-fi](https://ko-fi.com/lumiostudio)
+[MIT](LICENSE). Created by Ahmed Mohamed Gomaa ([lumiocraft](https://github.com/lumiocraft)).
