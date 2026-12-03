@@ -105,7 +105,7 @@ Ideas and pull requests are welcome. Open an issue first for anything big.
 
 ## License
 
-[MIT](LICENSE). Created by Ahmed Mohamed Gomaa ([lumiocraft](https://github.com/lumiocraft)).
+[MIT](LICENSE). Created by Lumiocraft ([lumiocraft](https://github.com/lumiocraft)).
 
 ---
 
