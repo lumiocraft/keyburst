@@ -18,6 +18,14 @@ A little desktop toy by [lumiocraft](https://github.com/lumiocraft). About 2.5 M
 
 </div>
 
+## Start here
+
+1. Download the zip for your PC from the [latest release](https://github.com/lumiocraft/keyburst/releases/latest): `windows-amd64` for most PCs, `windows-arm64` for Windows on ARM.
+
+2. Unzip it anywhere and double-click `keyburst.exe`. Nothing to install.
+
+3. Start typing. A small heart appears in the system tray, and the effect plays as you type.
+
 ## Why
 
 Typing is better when the screen cheers you on. keyburst draws small, colorful pastel particles next to your text cursor while you type. Hit **Space** or **Enter** for a bigger burst. That's the whole app.
