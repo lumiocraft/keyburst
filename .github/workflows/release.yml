@@ -25,7 +25,7 @@ jobs:
       - name: Build
         shell: pwsh
         run: |
-          $v = "${{ github.event.release.tag_name }}"
+          $v = "${{ github.event.release.tag_name }}".TrimStart('v')
           $env:CGO_ENABLED = "0"
           foreach ($arch in "amd64", "arm64") {
             $env:GOOS = "windows"; $env:GOARCH = $arch
@@ -33,8 +33,18 @@ jobs:
             Compress-Archive -Path keyburst.exe, README.md, LICENSE -DestinationPath "keyburst-$v-windows-$arch.zip" -Force
             Remove-Item keyburst.exe
           }
+      - name: Checksums
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem keyburst-*.zip
+          $lines = foreach ($f in $files) {
+            $h = (Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLower()
+            "$h  $($f.Name)"
+          }
+          $lines | Set-Content SHA256SUMS.txt -Encoding ascii
+          Get-Content SHA256SUMS.txt
       - name: Upload to the release
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ github.event.release.tag_name }}" keyburst-*.zip --clobber
+        run: gh release upload "${{ github.event.release.tag_name }}" keyburst-*.zip SHA256SUMS.txt --clobber
