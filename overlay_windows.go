@@ -217,7 +217,7 @@ func runOverlay(cfg Config) int {
 	pSetProcessDPIAware.Call()
 
 	if !cfg.Selftest {
-		name := utf16("Local\\LumioKeyburstSingleInstance")
+		name := utf16("Local\\KeyburstSingleInstance")
 		h, _, _ := pCreateMutexW.Call(0, 0, uintptr(unsafe.Pointer(name)))
 		if h == 0 {
 			return 1
@@ -248,8 +248,8 @@ func (a *app) init() bool {
 		pRegisterClassExW.Call(uintptr(unsafe.Pointer(&wc)))
 		return cn
 	}
-	ovCls := register("LumioKeyburstOverlay")
-	ctlCls := register("LumioKeyburstControl")
+	ovCls := register("KeyburstOverlay")
+	ctlCls := register("KeyburstControl")
 
 	a.vx = int(sysMetric(smXVirtScreen))
 	a.vy = int(sysMetric(smYVirtScreen))

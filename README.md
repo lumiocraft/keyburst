@@ -41,7 +41,6 @@ Typing is better when the screen cheers you on. keyburst draws small, colorful p
 1. Download the latest zip for your PC from the [Releases page](https://github.com/lumiocraft/keyburst/releases/latest) (`windows-amd64` for most PCs, `windows-arm64` for Windows on ARM).
 2. Unzip it anywhere and double-click `keyburst.exe`.
 
-   Older downloads shipped as `lumio-keyburst.exe`. It is the same program under its old name; new releases use `keyburst.exe`.
 3. Start typing. A small heart appears in your system tray.
 
 Windows SmartScreen may say the app is unrecognized, because the file is new and not code-signed. Click **More info**, then **Run anyway**. If you'd rather not trust a binary, [build it yourself](#build-from-source), it takes one command.
